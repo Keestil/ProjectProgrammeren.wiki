@@ -67,3 +67,10 @@ Het geluid is gelukt in het weekend en ik ben vrij tevreden. Ik heb ook het aant
 Dag 17:
 
 Vooral saai code lopen cleanen en report updaten. Verder merkte ik dat de muziek irritant begon te worden na een tijdje, dus heb ik besloten een menu te maken waarin men het geluid aan/uit kan doen.
+
+Dag 18:
+
+Nog steeds aan het kloten met het menu. Het verslag is zo goed als af en de code is ook zo goed als clean. Dus alleen het geluid nog en dan ben ik klaar denk ik :). Ik snap niet zo goed wat men in de readme wil though....
+
+Dag 19:
+
