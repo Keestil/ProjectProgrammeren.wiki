@@ -74,3 +74,4 @@ Nog steeds aan het kloten met het menu. Het verslag is zo goed als af en de code
 
 Dag 19:
 
+Vandaag alles gefixed. Echter kan mijn android studio geen project afspelen op een mobieltje :(. Ik baal wel heel erg, Ben heeft er ook naar gekeken en is er ook niet uitgekomen. Als het goed is heb ik alles voor 18:00 af en ga ik morgenochtend alles ff dubbelchecken
