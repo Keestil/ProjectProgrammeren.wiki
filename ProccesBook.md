@@ -75,3 +75,7 @@ Nog steeds aan het kloten met het menu. Het verslag is zo goed als af en de code
 Dag 19:
 
 Vandaag alles gefixed. Echter kan mijn android studio geen project afspelen op een mobieltje :(. Ik baal wel heel erg, Ben heeft er ook naar gekeken en is er ook niet uitgekomen. Als het goed is heb ik alles voor 18:00 af en ga ik morgenochtend alles ff dubbelchecken
+
+Dag 20:
+
+Vandaag heb ik alles nog even bekeken. Ik voel wel een lichte spanning voor de presentaties, maar mijn product werkt prima dus ik maak me geen zorgen. Ben heeft gister lang aan de Google USB Driver gezeten, maar is er niet uitgekomen, dus ik vrees dat mijn spel op een emulator moet worden tentoongesteld.
